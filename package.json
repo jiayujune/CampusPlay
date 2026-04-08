@@ -1,0 +1,9 @@
+{
+  "name": "campusplay",
+  "version": "1.0.0",
+  "description": "Campus sports MVP for booking courts, finding partners, and booking coaches.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
